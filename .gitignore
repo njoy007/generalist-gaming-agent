@@ -1,0 +1,42 @@
+# Data & large artifacts
+data/
+data_processed/
+*.parquet
+*.csv
+*.zip
+*.tar.gz
+*.sha256
+
+# Submissions & releases
+submissions/releases/
+submissions/logs/*.log
+submissions/logs/*.txt
+
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.bin
+checkpoints/
+weights/
